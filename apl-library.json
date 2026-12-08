@@ -1,0 +1,20 @@
+{
+  "name": "mini_imggen_numpy_lib",
+  "package": "mini_imggen_numpy_lib",
+  "version": "1.0.0",
+  "title": "مكتبة mini_imggen_numpy_lib للغة APL",
+  "description": "مكتبة mini_imggen_numpy_lib للغة APL. كلمات عربية للغة APL تلف حزمة mini_imggen_numpy_lib.",
+  "entry": "mini_imggen_numpy_lib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mini_imggen_numpy_lib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mini_imggen_numpy_lib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mini_imggen_numpy_lib"
+}
