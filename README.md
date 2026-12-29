@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mini_imggen_numpy_lib للغة APL
 
 مكتبة mini_imggen_numpy_lib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mini_imggen_numpy_lib`.
